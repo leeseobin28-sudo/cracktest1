@@ -1,0 +1,8 @@
+streamlit
+ultralytics
+pillow
+pillow-heif
+opencv-python-headless
+numpy
+torch
+torchvision
